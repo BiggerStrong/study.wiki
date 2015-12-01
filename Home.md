@@ -3,7 +3,7 @@ http://www.cnblogs.com/kenshincui/default.aspx?page=1   iOS开发系列
 http://www.dreamingwish.com/frontui/article/default/plist-field-list-it-is.html   iOS  plist字段
 http://www.cnblogs.com/kenshincui/p/3972100.html            iOS动画
 http://justsee.iteye.com/blog/2123545    iOS适配6和6plus  
-http://blog.jobbole.com/66885/     iOS开发常用小工具
+http://blog.jobbole.com/66885/     iOS开发常用小工具  
 http://code4app.com/course      学习视频
 http://www.cocoachina.com/special/fornew.html    iOS新手入门
 http://blog.csdn.net/yongyinmg/article/details/39315829      sizeclass学习
