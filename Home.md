@@ -8,10 +8,10 @@ http://code4app.com/course      学习视频
 http://www.cocoachina.com/special/fornew.html    iOS新手入门  
 http://blog.csdn.net/yongyinmg/article/details/39315829      size class学习  
 http://www.ui.cn/project.php?id=21165  pods配置  
-http://www.cocoachina.com/ios/20141219/10702.html   autolayout设置
-https://fabric.io/login        bug检测  http://www.cnblogs.com/daiweilai/p/4421340.html
-http://ww.liaoxuefeng.com/   git教程
-http://www.jianshu.com/p/dc81698a873c?utm_content=note&utm_medium=mobile_author_hots&utm_source=recommendation&utm_campaign=maleskine    简书上学习地址
+http://www.cocoachina.com/ios/20141219/10702.html   autolayout设置  
+https://fabric.io/login        bug检测  http://www.cnblogs.com/daiweilai/p/4421340.html  
+http://ww.liaoxuefeng.com/   git教程  
+http://www.jianshu.com/p/dc81698a873c?utm_content=note&utm_medium=mobile_author_hots&utm_source=recommendation&utm_campaign=maleskine    简书上学习地址  
 http://www.w3school.com.cn/html5/index.asp  h5学习资料
 http://www.bjbkws.com/online/   学习资料
 http://blog.csdn.net/sdhustyh/article/details/6603803/  h5学习地址
