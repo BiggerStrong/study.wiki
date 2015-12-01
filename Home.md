@@ -30,7 +30,7 @@ https://www.cocoacontrols.com iOS开源项目
 http://blog.csdn.net/wonderfogo/article/details/7096176 go语言资料  
 http://facebook.github.io/origami/   动画  
 https://modao.cc 原型图、交互图  
-http://www.zhihu.com/question/35874887装逼图  
+http://www.zhihu.com/question/35874887 装逼图  
 http://nshipster.cn  iOS开发  
 https://www.shinobicontrols.com/blog iOS开发  
 http://www.jianshu.com/users/c1442ed9959c/latest_articles  
